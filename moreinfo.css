@@ -1,0 +1,55 @@
+/* Container for book details */
+.book-details-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+}
+
+/* Book cover image */
+.book-details-container img {
+  width: 220px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Text section (title, author, price, description) */
+.content h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.content p {
+  margin: 6px 0;
+  line-height: 1.8;
+  color: #555;
+}
+
+#book-author {
+  font-style: italic;
+  color: #777;
+  font-size:22px;
+}
+
+#book-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff006e;
+  margin: 12px 0;
+}
+
+#book-description {
+  font-size: 16px;
+  color: #444;
+  margin-top: 15px;
+  line-height: 1.6;
+}

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookora</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <!-- header -->
+<header class="header">
+    
+    <div class="header-1">
+
+        <a href="#" class="logo"><i class="fas fa-book"></i>Bookora</a>
+
+        <form action="" class="search-form">
+            <input type="search" placeholder="Search here....." id="search-box">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="icons">
+            <!-- <div id="Search-btn" class="fas fa-search"></div> -->
+            <a href="#" id="wishlist-icon" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <div id="Login-btn" class="fas fa-user"></div>
+        </div>
+
+        <div id="wishlist-box" class="wishlist-box">
+            <h3>Your Wishlist</h3>
+            <ul id="wishlist-items"></ul>
+            <p id="empty-wishlist">Your Wishlist is Empty</p>
+        </div>
+
+        <div id="cart-box" class="cart-box">
+            <h3>Your Cart</h3>
+            <ul id="cart-items"></ul>
+            <p id="empty-cart">Your Cart is Empty</p>
+        </div>
+    
+    </div>
+    <div class="header-2">
+        <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="#features">features</a>
+        <a href="collections.html">Collections</a>
+        <a href="#arrivals">arrivals</a>
+        <a href="#reviews">reviews</a>
+        <a href="#contact-section">contact</a>
+        </nav>
+    </div>
+    
+</header>
+
+<!-- Bottom-navbar -->
+     <nav class="botton-navbar">
+        <a href="#home" class="fas fa-home"></a>
+        <a href="#features" class="fas fa-list"></a>
+        <a href="#arrivals" class="fas fa-tags"></a>
+        <a href="#reviews" class="fas fa-comments"></a>
+        <a href="#contact" class="fas fa-blog"></a>
+     </nav>
+
+     <!-- Login-form -->
+     <div class="Login-form-container">
+
+        <div id="close-login-btn" class="fas fa-times"></div>
+        
+        <!-- <form>
+            <h3>Sign in</h3>
+            <span>Username</span>
+            <input type="text" class="box" placeholder="Enter Your Name......">
+            <span>Password</span>
+            <input type="password" class="box" placeholder="Enter Your Password....">
+            <div class="checkbox">
+                <input type="checkbox" id="remember-me">
+                <label id="remember-me">remember me</label>
+            </div>
+            <button type="submit">Sign in</button>
+            <p>forgot password ? <a href="#"> Click here </a></p>
+            <p>Dont have an account <a href="#">Create one </a></p>
+        </form>
+     </div>
+     <div class="Login-form-container">
+    <div id="close-login-btn" class="fas fa-times"></div>
+     -->
+    <form>
+        <h3>Sign in</h3>
+        <span>Username</span>
+        <input type="text" class="box" placeholder="Enter Your Name......">
+        <span>Password</span>
+        <input type="password" class="box" placeholder="Enter Your Password....">
+
+        <div class="checkbox">
+            <input type="checkbox" id="remember-me">
+            <label for="remember-me">Remember me</label>
+        </div>
+
+        <button type="submit">Sign in</button>
+        
+        <p>Forgot password? 
+           <a href="#" class="forgot-password">Click here</a>
+        </p>
+        <p>Don’t have an account? 
+           <a href="#" class="create-account">Create one</a>
+        </p>
+    </form>
+</div>
+
+
+<!-- Home section -->
+
+<section class="home" id="home">
+
+    <div class="content">
+        <h3>Welcome to <span>Bookora</span></h3>
+        <p>Your one-stop destination for exploring, buying, <br>and reviewing books of every genre.</p>
+        <a href="#arrivals" class="btn">Shop Now</a>
+      
+    </div>
+    <!-- <div class="image">
+        <img src="./Book 1.jpg" alt="Book" width="230" height="300">
+    </div> -->
+
+</section>
+
+<!-- features -->
+<section class="features" id="features">
+  <h2 class="section-title">Our Features</h2>
+
+  <div class="features-container">
+    <div class="feature-card">
+      <img src="./assests/collections.webp" alt="Collection">
+      <h3>Vast Collection</h3>
+      <p>Explore thousands of books across genres – from fiction to self-help.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="./assests/review.avif" alt="Reviews">
+      <h3>Genuine Reviews</h3>
+      <p>Read honest reviews before buying and share your own experiences.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="./assests/delivery.webp" alt="Delivery">
+      <h3>Fast Delivery</h3>
+      <p>Get your favorite books delivered at lightning speed.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="./assests/recommendation.jpg" alt="Recommendations">
+      <h3>Smart Recommendations</h3>
+      <p>Personalized suggestions based on your reading preferences.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="./assests/interface.png" alt="User-Friendly Interface">
+      <h3>User-Friendly Interface</h3>
+      <p>Enjoy a simple, elegant, and responsive interface designed to make browsing effortless.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="./assests/payment.png" alt="Secure Payments">
+      <h3>Secure Payments</h3>
+      <p>Your transactions are fully secure with encrypted payments and trusted gateways.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Arrivals-section -->
+ <section class="arrivals" id="arrivals">
+    <h1 class="section-title">New Arrivals</h1>
+    <div class="arrival-container">
+        <!-- Book 1 -->
+        <div class="arrival-card">
+            <img src="./assests/Gatsby.jpg" alt="Book 1" width="80px">
+            <h3>The Great Gatsby</h3>
+            <p>Classic novel by F. Scott Fitzgerald</p>
+            <p class="price">$12.99</p>
+            <div class="btns">
+                <button class="btn wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="1">More Info</button>
+            </div>
+        </div>
+               <!-- Book 2 -->
+        <div class="arrival-card">
+            <img src="./assests/1984.jpg" alt="Book 2" width="80px">
+            <h3>1984</h3>
+            <p>Dystopian novel by George Orwell</p>
+            <p class="price">$9.99</p>
+            <div class="btns">
+                <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="2">More Info</button>
+            </div>
+        </div>
+        <!-- Book 3-->
+        <div class="arrival-card">
+            <img src="./assests/atomic.avif" alt="Book 3" height="300px">
+            <h3>Atomic Habits</h3>
+            <p>Self-help book by James Clear</p>
+             <p class="price">$15.50</p>
+            <div class="btns">
+                <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="3">More Info</button>
+            </div>
+        </div>
+        <!-- Book 4 -->
+        <div class="arrival-card">
+            <img src="./assests/edu.jpg" alt="Book 4">
+            <h3>Educated</h3>
+            <p>Memoir by Tara Westover</p>
+            <p class="price">$14.75</p>
+            <div class="btns">
+                <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="4">More Info</button>
+            </div>
+        </div>
+
+        <!-- Book 5 -->
+        <div class="arrival-card">
+            <img src="./assests/become.jpg" alt="Book 5" width="80px">
+            <h3>Becoming</h3>
+            <p>Memoir by Michelle Obama</p>
+            <p class="price">$16.00</p>
+            <div class="btns">
+                <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="5">More Info</button>
+            </div>
+        </div>
+
+        <!-- Book 6 -->
+        <div class="arrival-card">
+            <img src="./assests/pat.jpg" alt="Book 6" width="80px">
+            <h3>The Silent Patient</h3>
+            <p>Thriller by Alex Michaelides</p>
+            <p class="price">$13.25</p>
+            <div class="btns">
+                <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="6">More Info</button>
+            </div>
+        </div>
+        <!-- Book 7 -->
+        <div class="arrival-card">
+            <img src="./assests/ends with us.jpg" alt="It Ends With Us">
+            <h3>It Ends With Us</h3>
+            <p>by Colleen Hoover</p>
+            <p class="price">$14.99</p>
+            <div class="btns">
+                 <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn"data-id="7">More Info</button>
+            </div>
+        </div>           
+        <!--Book 8-->
+       <div class="arrival-card">
+            <img src="./assests/money.jpg" alt="The Psychology of Money">
+            <h3>The Psychology of Money</h3>
+            <p>by Morgan Housel</p>
+            <p class="price">$18.50</p>
+            <div class="btns">
+                <button class="wishlist-btn"> <i class="fas fa-heart"></i></button>
+                <button class="btn buy-btn">Buy Now</button>
+                <button class="btn info-btn" data-id="8">More Info</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="reviews" id="reviews">
+  <div class="review-box" id="review-box">
+    <!-- <h2 class="section-title">User Reviews</h2> -->
+    <div class="reviews-container">
+          <h2 class="section-title">User Reviews</h2>
+        <div class="review-card">
+            <p class="review-text">"Bookora is very user-friendly and makes browsing books easy."</p>
+            <h4 class="reviewer-name">- Emily R.</h4>
+        </div>
+
+        <div class="review-card">
+            <p class="review-text">"Fast checkout and smooth navigation. Love the wishlist feature!"</p>
+            <h4 class="reviewer-name">- David L.</h4>
+        </div>
+         <div class="review-card">
+                <p class="review-text">I love the new arrivals section. It feels like walking into a modern bookstore but online. Highly recommended!</p>
+                <h4 class="reviewer-name">- Alex R.</h4>
+         </div>
+         <div class="review-card">
+                <p class="review-text">The reviews section is really helpful in choosing what to read next. A great community-driven feature!</p>
+                <h4 class="reviewer-name">- Ananya P.</h4>
+         </div>
+    </div>
+    <div class="reviews-btn-container">
+        <button class="btn" onclick="window.location.href='reviews.html'">Read More Reviews</button>
+    </div>
+    </div>
+</section>
+
+      <!-- Contact -->
+  <section  id="contact-section" class="contact-section">
+    <div class="contact-container">
+      
+      <!-- Left: Form -->
+      <div class="contact-form">
+        <form id="contactForm">
+         <input type="text" id="name" placeholder="Enter your name" required autocomplete="off">
+         <input type="email" id="email" placeholder="Email" required autocomplete="off">
+         <input type="text" id="subject" placeholder="Enter Subject" required autocomplete="off">
+         <textarea id="message" placeholder="Enter Message" rows="6" required autocomplete="off"></textarea>
+         <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+
+      <!-- Right: Info -->
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p><strong>Address:</strong> Bookora, California, CA 91779</p>
+        <p><strong>Phone:</strong> +1 123 456 789</p>
+        <p><strong>Email:</strong> support@bookora.com</p>
+      </div>
+
+    </div>
+  </section>
+
+<!-- Font Awesome CDN for Social Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<!-- Footer Start -->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Brand / Logo -->
+    <div class="footer-brand">
+      <h2>📚 Bookora</h2>
+      <p>Get the breathing space now, and we’ll extend your term at the other end year for free.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <div class="footer-links">
+      <h3>Features</h3>
+      <ul>
+        <li><a href="#features">Vast Collection</a></li>
+        <li><a href="#features">Geniune Reviews</a></li>
+        <li><a href="#features">Fast Delivery</a></li>
+        <li><a href="#features">Smart Recommendations</a></li>
+        <li><a href="#features">User-Friendly Interface</a></li>
+        <li><a href="#features">Secure Payments</a></li>
+      </ul>
+    </div>
+
+    <!-- Site Map -->
+    <div class="footer-links">
+      <h3>Site Map</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="#arrivals">Arrivals</a></li>
+        <li><a href="#contact-section">FAQs</a></li>
+        <li><a href="#contact-section">Contact</a></li>
+      </ul>
+    </div>
+    
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright © 2025 All rights reserved | Made with ❤ by Colorlib</p>
+  </div>
+</footer>
+<!-- Footer End -->
+
+<!-- Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/your-kit-code.js" crossorigin="anonymous"></script>
+
+        <script src = "./script.js"></script>
+</body>
+</html>

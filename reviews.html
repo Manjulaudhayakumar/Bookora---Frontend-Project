@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Reviews - Bookora</title>
+    <link rel="stylesheet" href="./reviews.css">
+</head>
+<body>
+    <section class="all-reviews">
+        <h2 class="section-title">All User Reviews</h2>
+        <div id="reviews-container" class="reviews-container">
+
+            <div class="review-card">
+                <p class="review-text">Bookora has a sleek, modern interface that makes browsing books super easy and enjoyable. The search and filtering options are intuitive, and I always find what I’m looking for quickly.</p>
+                <h4 class="reviewer-name">- Emily R.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">The checkout process is seamless, and the website loads very fast. Wishlist feature is excellent; I can keep track of books I plan to buy later.</p>
+                <h4 class="reviewer-name">- David L.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">Book details are clear and thorough, and personalized recommendations make discovering new authors fun and easy.</p>
+                <h4 class="reviewer-name">- Sarah M.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">The website’s design is visually appealing. Animations and hover effects give a premium feel to the user experience.</p>
+                <h4 class="reviewer-name">- John K.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">Bookora has completely changed the way I discover books. The layout is clean, and navigation is effortless.</p>
+                <h4 class="reviewer-name">- Priya S.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">I love the new arrivals section. It feels like walking into a modern bookstore but online. Highly recommended!</p>
+                <h4 class="reviewer-name">- Alex R.</h4>
+                <div class="rating">⭐⭐⭐⭐</div>
+                </div>
+
+            <div class="review-card">
+               <p class="review-text">The website runs smoothly on my phone, and the responsive design makes browsing very comfortable.</p>
+               <h4 class="reviewer-name">- Meera L.</h4>
+               <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+               <p class="review-text">Minimalist yet elegant design. The attention to detail, from colors to typography, is spot on.</p>
+               <h4 class="reviewer-name">- Daniel W.</h4>
+               <div class="rating">⭐⭐⭐⭐</div>
+            </div>
+
+            <!-- <div class="review-card">
+                <p class="review-text">The reviews section is really helpful in choosing what to read next. A great community-driven feature!</p>
+                <h4 class="reviewer-name">- Ananya P.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="review-card">
+                <p class="review-text">Bookora combines functionality with beauty. It loads fast, looks great, and is very easy to use.</p>
+                <h4 class="reviewer-name">- Michael C.</h4>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div> -->
+
+           <div class="add-review">
+               <h3>Add Your Review</h3>
+               <form  id="review-form" class="review-form">
+                <input type="text" id="name" placeholder="Your Name...." required autocomplete="off">
+                <textarea id="review" rows="4" placeholder="Write Your Review...." required></textarea>
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option value="5">⭐⭐⭐⭐⭐</option>
+                    <option value="4">⭐⭐⭐⭐</option>
+                    <option value="3">⭐⭐⭐</option>
+                    <option value="2">⭐⭐</option>
+                    <option value="1">⭐</option>
+                </select>
+                <button type="submit">Submit Review</button>
+               </form>
+            </div>
+        </div>
+    </section>
+    <script src="./review.js"></script>
+</body>
+</html>
+
